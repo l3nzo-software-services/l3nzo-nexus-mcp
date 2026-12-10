@@ -1,0 +1,20 @@
+{
+  "name": "@l3nzo-nexux/neural-vector-codec",
+  "version": "1.0.0",
+  "description": "Zero-Word Intent Vector Bridge: 512-byte Ed25519-signed binary packet codec for L3NZO-NEXUS",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  },
+  "license": "MIT"
+}
+

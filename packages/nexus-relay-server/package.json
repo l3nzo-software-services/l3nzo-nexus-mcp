@@ -1,0 +1,26 @@
+{
+  "name": "@l3nzo/nexus-relay-server",
+  "version": "1.0.0",
+  "description": "Zero-cost serverless-ready WebSocket/HTTP relay with SQLite (local) & Cloudflare D1/Workers adapter",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "schema.sql"],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@l3nzo-nexux/neural-vector-codec": "^1.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "typescript": "^5.7.2",
+    "wrangler": "^4.172.1"
+  },
+  "license": "MIT"
+}

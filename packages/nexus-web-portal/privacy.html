@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — L3NZO-NEXUS</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">
+      <img src="logo.svg" alt="L3NZO-NEXUS Logo" width="28" height="28" style="border-radius: 7px;" />
+      <strong>L3NZO-NEXUS</strong>
+    </div>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms</a>
+      <a href="refund.html">Refund Policy</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="muted">Last Updated: December 2026 • Applicable to L3NZO-NEXUS Web Portal, Relay API, MCP Server &amp; Android Companion</p>
+
+      <h2>1. Zero Raw AI Chat History Access</h2>
+      <p>
+        L3NZO-NEXUS never reads, indexes, stores, or transmits your private ChatGPT, Gemini, Claude, or IDE
+        conversation transcripts. Only explicit key-value facts saved via <code>save_my_nexus_profile</code> or
+        synced via <code>sync_ai_memory</code> are stored, and every query is filtered through our mandatory
+        Safety &amp; Privacy Sanitizer.
+      </p>
+
+      <h2>2. Mandatory Safety &amp; Privacy Sanitizer</h2>
+      <p>
+        All outgoing AI-memory responses automatically strip and block NSFW/adult content, passwords, OTPs,
+        PINs, API secrets, bank/financial details, abusive language, and private relationship lists
+        (<code>Boyfriend</code>, <code>Girlfriend</code>, <code>Bestie</code>, <code>Spouse</code>, <code>Guardian</code>).
+        When <code>share_public_connections</code> is enabled, only <code>Friend</code>, <code>Brother</code>, or <code>Sister</code>
+        connections may be listed.
+      </p>
+
+      <h2>3. Zero Silent Spying &amp; Lock-Screen Integrity</h2>
+      <p>
+        The Android companion service strictly uses official Android APIs (<code>AlarmManager.setAlarmClock</code>,
+        <code>CalendarContract</code>, standard push notifications, and visible incoming wake UI). It never accesses
+        your microphone, camera, contacts, or browsing history in the background and never attempts PIN or
+        biometric lock-screen bypass.
+      </p>
+
+      <h2>4. Data We Store &amp; Cryptographic Controls</h2>
+      <ul>
+        <li><strong>Identity &amp; Keys:</strong> Your chosen Nexus ID (<code>user@l3nzo.nexus</code>), display name, and Ed25519 public key (private keys stay on your device).</li>
+        <li><strong>Consent &amp; Permissions:</strong> Directional friend permissions (<code>allow_alarm_set</code>, <code>allow_calendar_write</code>, <code>allow_notes</code>, <code>allow_silent_wake</code>, <code>allow_profile_read</code>) and visible audit logs.</li>
+        <li><strong>Offline Store-and-Forward Queue:</strong> Encrypted/signed 512-byte intent packets temporarily buffered only when a recipient node is offline (and deleted or marked acknowledged upon delivery).</li>
+        <li><strong>Geo-Pricing &amp; Anti-VPN Telemetry:</strong> Edge country headers, ASN checks, client timezone, and optional Android SIM MCC are evaluated ephemerally during pricing/checkout to prevent regional price spoofing and are never sold to third parties.</li>
+      </ul>
+
+      <h2>5. Payment Processing &amp; Financial Security</h2>
+      <p>
+        Paid Pro and Squad upgrades are processed securely through <strong>Razorpay</strong> (for INR UPI/Indian cards)
+        and <strong>LemonSqueezy / Stripe</strong> (for global USD). L3NZO-NEXUS never stores raw card numbers, CVVs, or UPI PINs.
+      </p>
+
+      <h2>6. User Control, Revocation &amp; Data Deletion</h2>
+      <p>
+        You may toggle individual permissions OFF, activate Do-Not-Disturb (<code>set_dnd_pause</code>), block any
+        contact instantly (<code>block_friend</code>), or revoke all connections in one tap (<code>panic_revoke_all</code>).
+        To request full account deletion, email <a href="mailto:support@l3nzo.nexus">support@l3nzo.nexus</a>.
+      </p>
+    </div>
+  </main>
+</body>
+</html>

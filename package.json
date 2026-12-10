@@ -1,0 +1,22 @@
+{
+  "name": "l3nzo-nexus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "L3NZO-NEXUS: Zero-cost, serverless-ready universal Multi-AI MCP Protocol with Zero-Word Intent Vector Bridge",
+  "license": "MIT",
+  "workspaces": [
+    "packages/neural-vector-codec",
+    "packages/nexus-relay-server",
+    "packages/nexus-mcp-server"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "node test_flow.js",
+    "start:relay": "npm run start --workspace=@l3nzo/nexus-relay-server",
+    "start:mcp": "npm run start --workspace=@l3nzo/nexus-mcp-server"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
+

@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Local Databases & Logs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.dev.vars
+*.pem
+*.key
+packages/nexus-relay-server/wrangler.toml
+
+# Android / Flutter
+packages/nexus-android-bridge/.dart_tool/
+packages/nexus-android-bridge/.flutter-plugins
+packages/nexus-android-bridge/.flutter-plugins-dependencies
+packages/nexus-android-bridge/build/
+packages/nexus-android-bridge/android/.gradle/
+packages/nexus-android-bridge/android/local.properties
+
+# Cloudflare Wrangler & Firebase CLI cache
+.wrangler/
+.firebase/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

@@ -1,0 +1,12 @@
+{
+  "name": "l3nzo-nexus",
+  "version": "1.0.0",
+  "description": "L3NZO-NEXUS Cross-AI MCP Bridge & Smart Wake Protocol for ChatGPT, Claude, Gemini & Android.",
+  "mcpServers": {
+    "l3nzo-nexus": {
+      "httpUrl": "https://l3nzo-nexus-relay.vasanthvarman07.workers.dev/mcp",
+      "timeout": 30000
+    }
+  }
+}
+

@@ -1,0 +1,11 @@
+---
+description: Strict GitHub push approval policy for L3NZO-NEXUS
+alwaysApply: true
+---
+
+# GitHub Push Approval Policy
+
+- NEVER run `git push` or `git push --force` unprompted after intermediate edits or fixes.
+- Commit changes locally if appropriate, run `npm run build` and `npm test`, and wait until the user explicitly asks to push to GitHub once at the very end when all work is finished.
+- Deploying to Firebase Hosting or Cloudflare Workers may still proceed when requested, separate from GitHub pushes.
+

@@ -1,0 +1,23 @@
+name = "l3nzo-nexus-relay"
+main = "src/cloudflare-worker.ts"
+workers_dev = true
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Copy this template to `wrangler.toml` (gitignored) and replace with your own D1 database_id:
+#   npx wrangler d1 create l3nzo-nexus-db
+[[d1_databases]]
+binding = "DB"
+database_name = "l3nzo-nexus-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+RELAY_MODE = "cloudflare-d1"
+# Set secrets via:
+#   npx wrangler secret put NEXUS_ADMIN_MASTER_KEY
+#   npx wrangler secret put NEXUS_SMS_SIGNING_SECRET
+#   npx wrangler secret put PAYMENT_ENABLED
+#   npx wrangler secret put RAZORPAY_KEY_ID
+#   npx wrangler secret put RAZORPAY_KEY_SECRET
+#   npx wrangler secret put RAZORPAY_WEBHOOK_SECRET
+

@@ -1,0 +1,21 @@
+User-agent: Googlebot
+Allow: /
+Disallow: /admin.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin.html
+
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://l3nzo-nexus-mcp.web.app/sitemap.xml

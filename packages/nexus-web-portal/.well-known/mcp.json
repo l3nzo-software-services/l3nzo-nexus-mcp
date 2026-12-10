@@ -1,0 +1,53 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/mcp-manifest.json",
+  "name": "l3nzo-nexus",
+  "displayName": "L3NZO-NEXUS Universal Multi-AI MCP Bridge",
+  "version": "1.0.0",
+  "description": "Zero-cost, serverless-ready Multi-AI (ChatGPT, Gemini, Claude, Antigravity IDE) MCP Protocol with 512-byte Ed25519 Zero-Word Intent Vector Bridge, Mutual Consent, Lock-Screen Alarms & Calendar Sync, and Safe AI-Memory Answering.",
+  "homepage": "https://l3nzo-nexus-mcp.web.app",
+  "privacyPolicy": "https://l3nzo-nexus-mcp.web.app/privacy.html",
+  "termsOfService": "https://l3nzo-nexus-mcp.web.app/terms.html",
+  "repository": "https://github.com/l3nzo-software-services/l3nzo-nexus-mcp",
+  "license": "MIT",
+  "authentication": {
+    "type": "none"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://l3nzo-nexus-relay.vasanthvarman07.workers.dev/mcp"
+  },
+  "stdio": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "@l3nzo-nexux/nexus-mcp-server"],
+    "env": {
+      "NEXUS_RELAY_URL": "https://l3nzo-nexus-relay.vasanthvarman07.workers.dev",
+      "NEXUS_RELAY_WS_URL": "wss://l3nzo-nexus-relay.vasanthvarman07.workers.dev"
+    }
+  },
+  "prompts": ["l3nzo-nexus"],
+  "tools": [
+    "register_nexus_id",
+    "generate_invite_code",
+    "send_friend_request",
+    "accept_friend_request",
+    "toggle_friend_permission",
+    "save_my_nexus_profile",
+    "get_friend_profile",
+    "sync_ai_memory",
+    "query_friend_ai_memory",
+    "set_friend_alarm",
+    "add_friend_calendar_event",
+    "send_friend_note",
+    "send_friend_message",
+    "wake_friend_device",
+    "voice_wake_friend",
+    "trigger_distress_sos",
+    "get_audit_log",
+    "block_friend",
+    "panic_revoke_all",
+    "set_dnd_pause",
+    "get_pro_pricing_quote"
+  ]
+}
+

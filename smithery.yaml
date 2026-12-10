@@ -1,0 +1,31 @@
+# L3NZO-NEXUS Smithery Configuration
+# Repository: https://github.com/l3nzo-software-services/l3nzo-nexus-mcp
+# Remote Streamable HTTP MCP Endpoint: https://l3nzo-nexus-relay.vasanthvarman07.workers.dev/mcp
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      NEXUS_RELAY_URL:
+        type: string
+        default: "https://l3nzo-nexus-relay.vasanthvarman07.workers.dev"
+        description: "L3NZO-NEXUS Cross-AI MCP Bridge HTTP Relay URL (https://l3nzo-nexus-relay.vasanthvarman07.workers.dev)"
+      NEXUS_RELAY_WS_URL:
+        type: string
+        default: "wss://l3nzo-nexus-relay.vasanthvarman07.workers.dev"
+        description: "L3NZO-NEXUS Relay Server WebSocket URL"
+      NEXUS_ID:
+        type: string
+        default: ""
+        description: "Your Nexus ID (e.g. alex@l3nzo.nexus)"
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "@l3nzo-nexux/nexus-mcp-server"],
+      env: {
+        NEXUS_RELAY_URL: config.NEXUS_RELAY_URL || "https://l3nzo-nexus-relay.vasanthvarman07.workers.dev",
+        NEXUS_RELAY_WS_URL: config.NEXUS_RELAY_WS_URL || "wss://l3nzo-nexus-relay.vasanthvarman07.workers.dev",
+        NEXUS_ID: config.NEXUS_ID || ""
+      }
+    })
+

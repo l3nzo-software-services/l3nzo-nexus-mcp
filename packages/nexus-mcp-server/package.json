@@ -1,0 +1,32 @@
+{
+  "name": "@l3nzo-nexux/nexus-mcp-server",
+  "version": "1.0.0",
+  "description": "Universal Multi-AI MCP Server for L3NZO-NEXUS (ChatGPT, Gemini CLI, Claude, Antigravity IDE)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "l3nzo-nexus-mcp": "dist/index.js"
+  },
+  "files": ["dist"],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@l3nzo-nexux/neural-vector-codec": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "typescript": "^5.7.2"
+  },
+  "license": "MIT"
+}
+

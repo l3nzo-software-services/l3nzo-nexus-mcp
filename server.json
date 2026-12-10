@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.l3nzo-software-services/l3nzo-nexus",
+  "title": "L3NZO-NEXUS Cross-AI MCP Bridge",
+  "description": "Zero-cost Multi-AI MCP Bridge & Smart Wake Protocol connecting ChatGPT, Claude, Gemini, Antigravity IDE, and Android with mutual consent, ~SenderName attribution, and Safe AI-Memory Answering.",
+  "version": "1.0.0",
+  "websiteUrl": "https://l3nzo-nexus-mcp.web.app",
+  "repository": {
+    "url": "https://github.com/l3nzo-software-services/l3nzo-nexus-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@l3nzo-nexux/nexus-mcp-server",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://l3nzo-nexus-relay.vasanthvarman07.workers.dev/mcp"
+    }
+  ]
+}
+
